@@ -1,0 +1,10 @@
+.sectionII-bg {
+  background: url("../img/img2.jpg");
+  background-position: right 35% bottom 45%;
+  height: 600px;
+}
+@media (max-width: 800px) {
+  .sectionII-bg {
+    height: 400px;
+  }
+}

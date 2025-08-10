@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <link rel="shortcut icon" href="../img/favicon.ico" type="image/x-icon">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../styles/imports.css">
+  <title>Maderé | Agendamento</title>
+</head>
+
+<body>
+  <div>
+    <nav class="items-links">
+      <ul class="items">
+        <li><a href="#contato">Contato</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a class="btn" href="agendamento.html">Agende uma Consulta</a></li>
+      </ul>
+    </nav>
+    <header class="header-bg sobre">
+      <div class="logo">
+        <a href="../index.html" id="logo">Maderé</a>
+      </div>
+      <div class="menu">
+        <span>☰</span>
+      </div>
+    </header>
+  </div>
+
+  <section class="agendamento-texto-bg">
+    <main class="main-text-agendamento js-scroll">
+      <h1 class="title-h1">Agende uma consulta</h1>
+      <p class="text-p">Carpintaria personalizada, feita pra você.</p>
+    </main>
+  </section>
+
+  <section class="section-agendamento-bg">
+    <div class="section-agendamento-container">
+      <div class="agendamento-servico js-scroll">
+        <div class="agen-text">
+          <h1>Móveis Planejados</h1>
+          <p class="text-p">Design personalizado para residências e empresas, com acabamento artesanal.</p>
+        </div>
+        <div>
+          <button onclick="showForm(event)" class="btn-agendamento">+</button>
+        </div>
+        <form class="form-items">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome">
+          <label for="email">Email</label>
+          <input type="text" id="email" name="email">
+          <label for="numero">Seu Número</label>
+          <input type="number" id="numero" name="numero">
+          <button>Solicitar Orçamento</button>
+        </form>
+      </div>
+      <div class="agendamento-servico js-scroll">
+        <div class="agen-text">
+          <h1>Restauro de peças antigas</h1>
+          <p class="text-p">Recuperação de móveis e estruturas de madeira, preservando sua história e beleza original.</p>
+        </div>
+        <div>
+          <button onclick="showForm(event)" class="btn-agendamento">+</button>
+        </div>
+        <form class="form-items">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome">
+          <label for="email">Email</label>
+          <input type="text" id="email" name="email">
+          <label for="numero">Seu Número</label>
+          <input type="number" id="numero" name="numero">
+          <button>Solicitar Orçamento</button>
+        </form>
+      </div>
+      <div class="agendamento-servico js-scroll">
+        <div class="agen-text">
+          <h1>Marcenaria decorativa</h1>
+          <p class="text-p">Produção de itens decorativos como painéis, molduras e esculturas em madeira com acabamento artesanal.</p>
+        </div>
+        <div>
+          <button onclick="showForm(event)" class="btn-agendamento">+</button>
+        </div>
+        <form class="form-items">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome">
+          <label for="email">Email</label>
+          <input type="text" id="email" name="email">
+          <label for="numero">Seu Número</label>
+          <input type="number" id="numero" name="numero">
+          <button>Solicitar Orçamento</button>
+        </form>
+      </div>
+      <div class="agendamento-servico js-scroll">
+        <div class="agen-text">
+          <h1>Projetos personalizados</h1>
+          <p class="text-p">Desenvolvimento de soluções únicas para ambientes residenciais ou comerciais, com design exclusivo.</p>
+        </div>
+        <div>
+          <button onclick="showForm(event)" class="btn-agendamento">+</button>
+        </div>
+        <form class="form-items">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome">
+          <label for="email">Email</label>
+          <input type="text" id="email" name="email">
+          <label for="numero">Seu Número</label>
+          <input type="number" id="numero" name="numero">
+          <button>Solicitar Orçamento</button>
+        </form>
+      </div>
+      <div class="agendamento-servico js-scroll">
+        <div class="agen-text">
+          <h1>Revestimentos em madeira</h1>
+          <p class="text-p">Aplicação de madeira em paredes e tetos para criar ambientes acolhedores e sofisticados</p>
+        </div>
+        <div>
+          <button onclick="showForm(event)" class="btn-agendamento">+</button>
+        </div>
+        <form class="form-items">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome">
+          <label for="email">Email</label>
+          <input type="text" id="email" name="email">
+          <label for="numero">Seu Número</label>
+          <input type="number" id="numero" name="numero">
+          <button>Solicitar Orçamento</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <footer class="footer-bg" id="contato">
+    <div class="footer-container">
+      <h1 class="title-h1">Maderé carpintaria sob encomenda</h1>
+      <p class="text-p">email@exemplo.com</p>
+      <p class="text-p footer-number">(555) 555-5555</p>
+      <div class="footer-icons">
+        <div>
+          <img src="../img/instagram.svg" alt="">
+        </div>
+        <div>
+          <img src="../img/whatsapp.svg" alt="">
+        </div>
+        <div>
+          <img src="../img/facebook.svg" alt="">
+        </div>
+      </div>
+    </div>
+    <div>
+      <p class="footer-text">Copyright@2025; Designed by Clebert</p>
+    </div>
+  </footer>
+  <script src="../main.js"></script>
+</body>
+
+</html>

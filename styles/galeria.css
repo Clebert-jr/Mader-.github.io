@@ -1,0 +1,33 @@
+.galeria-bg {
+  background-color: #fff;
+  padding: 150px 20px;
+}
+.galeria-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1300px;
+  margin: 0 auto;
+  gap: 40px;
+}
+.galeria-items-img img {
+  border-radius: 4px;
+}
+@media (max-width: 800px) {
+  .galeria-container {
+    gap: 20px;
+  }
+  .galeria-items-img img {
+    height: 483px;
+  }
+  .galeria-bg {
+    padding: 70px 20px;
+  }
+}
+@media (max-width: 600px) {
+  .galeria-container {
+    grid-template-columns: 1fr;
+  }
+  .galeria-items-img img {
+    height: 283px;
+  }
+}

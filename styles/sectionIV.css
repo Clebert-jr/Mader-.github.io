@@ -1,0 +1,10 @@
+.sectionIV-bg {
+  background: url("../img/img3.jpg");
+  background-position: 75% 25%;
+  height: 600px;
+}
+@media (max-width: 800px) {
+  .sectionIV-bg {
+    height: 400px;
+  }
+}

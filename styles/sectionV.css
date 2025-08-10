@@ -1,0 +1,21 @@
+.sectionV-bg {
+  background: #1c1c1c;
+  padding: 150px 20px;
+}
+.sectionV-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  text-align: center;
+}
+.sectionV-container h1 {
+  margin-bottom: 20px;
+}
+.sectionV-container h1,
+.sectionV-container p {
+  color: #dddddd;
+}
+@media (max-width: 800px) {
+  .sectionV-bg {
+    padding: 70px 20px;
+  }
+}

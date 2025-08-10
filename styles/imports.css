@@ -1,0 +1,19 @@
+@import url("global.css");
+@import url("text.css");
+@import url("header.css");
+@import url("main.css");
+@import url("menu.css");
+@import url("btn.css");
+@import url("sectionI.css");
+@import url("sectionII.css");
+@import url("sectionIII.CSS");
+@import url("sectionIV.css");
+@import url("sectionV.css");
+@import url("footer.css");
+
+/*import exclusivo para sobre.hmtl */
+@import url("sobre.css");
+/*import exclusivo para galeria.hmtl */
+@import url("galeria.css");
+/*import exclusivo para agendamento.hmtl */
+@import url("agendamento.css");

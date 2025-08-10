@@ -1,0 +1,12 @@
+.background-init {
+  background: url("../img/img1.jpg");
+  height: 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+.main-text {
+  padding: 40px 20px;
+  margin: 15% auto 0px auto;
+  text-align: center;
+}

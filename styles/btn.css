@@ -1,0 +1,33 @@
+.btn {
+  padding: 20px 60px;
+  margin-top: 30px;
+  font-size: 1.2rem;
+  color: rgb(78, 51, 1);
+  background-color: rgb(255, 170, 12);
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: 0.4s ease;
+  box-shadow: 0px 2px 8px 0px rgb(85, 55, 0);
+}
+.btn:hover {
+  background-color: rgb(85, 55, 0);
+  color: rgb(255, 214, 139);
+  transition: 0.4s ease;
+}
+.btn-agendamento {
+  padding: 10px 15px;
+  border: 1px solid #111;
+  background-color: #fff;
+  border-radius: 2px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.btn-agendamento:hover {
+  border: 1px solid #111;
+  background-color: #111;
+  color: #fff;
+  transition: 0.3s ease;
+  box-shadow: 0px 1px 4px 0px #111;
+}
